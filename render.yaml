@@ -24,3 +24,4 @@ databases:
     plan: free
     databaseName: munix
     user: munix
+cwlbuildCommand: npm install && mkdir -p public && cp index.html app.js style.css phonepe-qr.png public/
